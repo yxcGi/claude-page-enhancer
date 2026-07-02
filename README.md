@@ -1,6 +1,8 @@
 # Claude Page Enhancer
 
-Claude Page Enhancer 是一个面向 claude.ai 网页的 Chrome 扩展，用来改善长内容阅读、公式复制和页面宽度控制体验。
+> A Chrome (Manifest V3) extension that enhances claude.ai: adjustable chat width, page backgrounds, Markdown rendering for sent prompts, and click-to-copy LaTeX formulas.
+
+Claude Page Enhancer 是一个面向 claude.ai 网页的 Chrome 扩展（Manifest V3），用来改善长内容阅读、公式复制和页面宽度控制体验。
 
 它只在 `claude.ai` 生效，不会影响其他网站。
 
@@ -18,7 +20,7 @@ Claude Page Enhancer 是一个面向 claude.ai 网页的 Chrome 扩展，用来�
 
 ### 从 GitHub 下载
 
-1. 打开本项目的 GitHub 页面。
+1. 打开本项目的 GitHub 页面：<https://github.com/yxcGi/claude-page-enhancer>。
 2. 点击页面右上方的 `Code`。
 3. 选择 `Download ZIP`。
 4. 下载完成后，解压 ZIP 文件。
